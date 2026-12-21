@@ -1,5 +1,3 @@
-<a href="https://bogdanbaciu.com"><img src="assets/banner.png" alt="Bogdan Baciu. Finance × Technology. Software that gets better while I sleep. Pictured: Puddles, a golden doodle." width="100%"></a>
-
 **Coming out of stealth in late February 2027 with an open-core product. General availability in the June to July period.**
 
 Finance by training, technology by habit. Also goes by Dan. Based in Dubai. Everything longer lives at **[bogdanbaciu.com](https://bogdanbaciu.com)**.
