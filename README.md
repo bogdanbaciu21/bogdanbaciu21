@@ -1,3 +1,5 @@
+<a href="https://bogdanbaciu.com"><img src="assets/banner.png" alt="Dan (Bogdan) Baciu." width="100%"></a>
+
 **Coming out of stealth in late February 2027 with an open-core product. General availability in the June to July period.**
 
 Finance by training, technology by habit. Also goes by Dan. Based in Dubai. Everything longer lives at **[bogdanbaciu.com](https://bogdanbaciu.com)**.
@@ -23,7 +25,7 @@ A documentation fix so the ontology uses the same concept names as its mapping e
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://bogdanbaciu.com/thoughts/anatomy-of-a-compounder"><img src="assets/anatomy-of-a-compounder.jpg" alt="" width="100%"><br><b>The Anatomy of a Compounder</b></a><br><sub>How seven great companies actually created shareholder returns, split into the five drivers of equity return.</sub></td>
+<td width="33%" valign="top"><a href="https://bogdanbaciu.com/thoughts/anatomy-of-a-compounder"><img src="assets/anatomy-of-a-compounder.png" alt="" width="100%"><br><b>The Anatomy of a Compounder</b></a><br><sub>How seven great companies actually created shareholder returns, split into the five drivers of equity return.</sub></td>
 <td width="33%" valign="top"><a href="https://bogdanbaciu.com/thoughts/value-driver-trees"><img src="https://bogdanbaciu.com/images/posts/value-driver-trees/hero.png" alt="" width="100%"><br><b>Value Driver Trees</b></a><br><sub>Enterprise value is a product of a handful of numbers, most of which you do not control.</sub></td>
 <td width="33%" valign="top"><a href="https://bogdanbaciu.com/thoughts/financial-modeling-curriculum"><img src="https://bogdanbaciu.com/images/posts/financial-modeling-curriculum/hero.webp" alt="" width="100%"><br><b>Financial Modeling Curriculum · FREE (pending)</b></a><br><sub>A full course with templates, from zero to a finished three-statement model.</sub></td>
 </tr>
